@@ -254,7 +254,7 @@ ALTER TABLE `books`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `cache`
+-- Indexes for table `cache`fgb,nv
 --
 ALTER TABLE `cache`
   ADD PRIMARY KEY (`key`),
